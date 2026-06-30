@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="ru">
+<html lang="uk">
 <head>
   <meta charset="utf-8"/>
   <meta name="viewport" content="width=device-width, initial-scale=1"/>
@@ -11,56 +11,56 @@
     <div class="topbar">
       <h1>
         Links Overseer |
-        <a href="https://github.com/okpulse" target="_blank" rel="noopener noreferrer">
-          by Pulse
+        <a href="https://osintflow.com/" target="_blank" rel="noopener noreferrer">
+          OsintFlow
         </a>
       </h1>
       <label class="language-switcher">
-        <span data-i18n="ui.language">Язык</span>
+        <span data-i18n="ui.language">Мова</span>
         <select id="languageSelect" aria-label="Language">
-          <option value="ru">RU</option>
+          <option value="uk">UA</option>
           <option value="en">EN</option>
         </select>
       </label>
     </div>
     <p class="subtitle" data-i18n="app.subtitle">
-      Проверка ссылок, сбор картинок и документов: введите стартовый адрес и глубину обхода.
+      Перевірка посилань, збір зображень і документів: введіть стартову адресу та глибину обходу.
     </p>
 
     <div class="card">
       <div class="row">
-        <label data-i18n="form.startUrl">Стартовый URL</label>
+        <label data-i18n="form.startUrl">Стартовий URL</label>
         <input id="startUrl" placeholder="https://example.com" />
       </div>
       <div class="row">
-        <label data-i18n="form.depth">Глубина обхода</label>
+        <label data-i18n="form.depth">Глибина обходу</label>
         <div class="col">
           <input id="depth" type="number" min="0" max="5" value="2" />
           <small class="hint-line" data-i18n="form.depthHint">
-            2 — по умолчанию; 0 — только указанная страница; максимум — 5.
+            2 — за замовчуванням; 0 — лише вказана сторінка; максимум — 5.
           </small>
         </div>
       </div>
       <div class="row small">
         <label>
           <input type="checkbox" id="respectRobots" checked />
-          <span data-i18n="form.respectRobots">Учитывать</span> <code>robots.txt</code>
-          <span class="hint-inline" data-i18n-title="form.robotsTitle" title="Будут учитываться правила Disallow и crawl-delay.">?</span>
+          <span data-i18n="form.respectRobots">Враховувати</span> <code>robots.txt</code>
+          <span class="hint-inline" data-i18n-title="form.robotsTitle" title="Будуть враховуватися правила Disallow і crawl-delay.">?</span>
         </label>
       </div>
       <div class="row small">
         <label>
           <input type="checkbox" id="downloadImages" />
-          <span data-i18n="form.downloadImages">Скачивать картинки для анализа метаданных и разрешения</span>
+          <span data-i18n="form.downloadImages">Завантажувати зображення для аналізу метаданих і роздільної здатності</span>
         </label>
-        <small class="hint-line" data-i18n="form.downloadImagesHint">Если включено — картинки сохраняются в папку сайта и сразу анализируются.</small>
+        <small class="hint-line" data-i18n="form.downloadImagesHint">Якщо увімкнено — зображення зберігаються в папку сайту й одразу аналізуються.</small>
       </div>
       <div class="row small">
         <label>
           <input type="checkbox" id="downloadDocuments" />
-          <span data-i18n="form.downloadDocuments">Скачивать документы для анализа метаданных</span>
+          <span data-i18n="form.downloadDocuments">Завантажувати документи для аналізу метаданих</span>
         </label>
-        <small class="hint-line" data-i18n="form.downloadDocumentsHint">Если включено — документы сохраняются в папку сайта и сразу анализируются.</small>
+        <small class="hint-line" data-i18n="form.downloadDocumentsHint">Якщо увімкнено — документи зберігаються в папку сайту й одразу аналізуються.</small>
       </div>
       <div class="actions">
         <button id="startBtn" data-i18n="buttons.start">Старт</button>
@@ -71,32 +71,32 @@
           <span id="barFill" style="width:0%"></span>
         </div>
         <div class="stats">
-          <span id="statVisited">Посещено: 0</span>
-          <span id="statQueued">В очереди: 0</span>
-          <span id="statDiscovered">Найдено: 0</span>
-          <span id="statErrors">Ошибки: 0</span>
+          <span id="statVisited">Відвідано: 0</span>
+          <span id="statQueued">У черзі: 0</span>
+          <span id="statDiscovered">Знайдено: 0</span>
+          <span id="statErrors">Помилки: 0</span>
         </div>
       </div>
     </div>
 
     <div class="card">
       <div class="tabs" id="mainTabs">
-        <button class="tab active" data-tab="links" data-i18n="tabs.links">Ссылки</button>
-        <button class="tab" data-tab="images" data-i18n="tabs.images">Картинки</button>
-        <button class="tab" data-tab="documents" data-i18n="tabs.documents">Документы</button>
+        <button class="tab active" data-tab="links" data-i18n="tabs.links">Посилання</button>
+        <button class="tab" data-tab="images" data-i18n="tabs.images">Зображення</button>
+        <button class="tab" data-tab="documents" data-i18n="tabs.documents">Документи</button>
         <button class="tab" data-tab="whois">WHOIS</button>
       </div>
 
       <div id="linksPanel">
         <div class="chip-row" id="filterChips">
-          <button class="chip active" data-mode="all" data-i18n="filters.all">Все</button>
-          <button class="chip" data-mode="internal" data-i18n="filters.internal">Внутренние</button>
-          <button class="chip" data-mode="external" data-i18n="filters.external">Внешние</button>
+          <button class="chip active" data-mode="all" data-i18n="filters.all">Усі</button>
+          <button class="chip" data-mode="internal" data-i18n="filters.internal">Внутрішні</button>
+          <button class="chip" data-mode="external" data-i18n="filters.external">Зовнішні</button>
           <button class="chip" data-mode="2">2xx</button>
           <button class="chip" data-mode="3">3xx</button>
           <button class="chip" data-mode="4">4xx</button>
           <button class="chip" data-mode="5">5xx</button>
-          <button class="chip" data-mode="e" data-i18n="filters.errors">Ошибки</button>
+          <button class="chip" data-mode="e" data-i18n="filters.errors">Помилки</button>
         </div>
         <div id="summary" class="summary"></div>
 
@@ -105,9 +105,9 @@
             <thead>
               <tr>
                 <th>URL</th>
-                <th data-i18n="links.sitePage">Страница сайта</th>
+                <th data-i18n="links.sitePage">Сторінка сайту</th>
                 <th data-i18n="links.status">Статус</th>
-                <th data-i18n="links.timeMs">Время, мс</th>
+                <th data-i18n="links.timeMs">Час, мс</th>
                 <th data-i18n="links.internalShort">Внутр.?</th>
               </tr>
             </thead>
@@ -118,19 +118,19 @@
 
       <div id="imagesPanel" class="hidden-panel">
         <p class="subtitle small-sub" data-i18n="images.subtitle">
-          Галерея всех найденных картинок на сайте. Клик по превью — увеличить. Для анализа метаданных нажмите «Скачать».
+          Галерея всіх знайдених зображень на сайті. Клік по превʼю — збільшити. Для аналізу метаданих натисніть «Завантажити».
         </p>
         <div class="table-wrapper">
           <table id="imagesTable" class="images-table">
             <thead>
               <tr>
-                <th data-i18n="images.image">Картинка</th>
-                <th data-i18n="images.imageUrl">URL картинки</th>
-                <th data-i18n="images.page">Страница</th>
+                <th data-i18n="images.image">Зображення</th>
+                <th data-i18n="images.imageUrl">URL зображення</th>
+                <th data-i18n="images.page">Сторінка</th>
                 <th>ALT</th>
-                <th data-i18n="images.resolution">Разрешение</th>
-                <th data-i18n="images.metadata">Метаданные</th>
-                <th data-i18n="images.actions">Действия</th>
+                <th data-i18n="images.resolution">Роздільна здатність</th>
+                <th data-i18n="images.metadata">Метадані</th>
+                <th data-i18n="images.actions">Дії</th>
               </tr>
             </thead>
             <tbody></tbody>
@@ -140,20 +140,20 @@
 
       <div id="documentsPanel" class="hidden-panel">
         <p class="subtitle small-sub" data-i18n="documents.subtitle">
-          Все найденные документы на сайте. Можно скачивать по одному или включить массовое скачивание перед стартом.
+          Усі знайдені документи на сайті. Можна завантажувати по одному або увімкнути масове завантаження перед стартом.
         </p>
         <div class="documents-toolbar">
           <div id="documentsSummary" class="summary"></div>
           <div id="documentsActions" class="documents-actions">
-            <button id="downloadAllDocumentsBtn" type="button" class="secondary" data-i18n="documents.downloadAll">Скачать все</button>
-            <button id="documentsReportBtn" type="button" class="secondary" data-i18n="documents.report">Отчёт</button>
-            <button id="documentsTableBtn" type="button" class="secondary hidden-panel" data-i18n="documents.backToTable">К таблице</button>
-            <button id="documentsExportPdfBtn" type="button" class="secondary" data-i18n="documents.exportPdf">Экспорт PDF</button>
-            <button id="documentsExportJsonBtn" type="button" class="secondary" data-i18n="documents.exportJson">Экспорт JSON</button>
+            <button id="downloadAllDocumentsBtn" type="button" class="secondary" data-i18n="documents.downloadAll">Завантажити все</button>
+            <button id="documentsReportBtn" type="button" class="secondary" data-i18n="documents.report">Звіт</button>
+            <button id="documentsTableBtn" type="button" class="secondary hidden-panel" data-i18n="documents.backToTable">До таблиці</button>
+            <button id="documentsExportPdfBtn" type="button" class="secondary" data-i18n="documents.exportPdf">Експорт PDF</button>
+            <button id="documentsExportJsonBtn" type="button" class="secondary" data-i18n="documents.exportJson">Експорт JSON</button>
           </div>
         </div>
         <div id="documentFilterChips" class="chip-row">
-          <button class="chip active" data-doc-mode="all" data-i18n="filters.all">Все</button>
+          <button class="chip active" data-doc-mode="all" data-i18n="filters.all">Усі</button>
           <button class="chip" data-doc-mode="pdf">PDF</button>
           <button class="chip" data-doc-mode="doc">DOC/DOCX</button>
           <button class="chip" data-doc-mode="xls">XLS/XLSX</button>
@@ -164,13 +164,13 @@
           <table id="documentsTable" class="documents-table">
             <thead>
               <tr>
-                <th data-i18n="documents.name">Имя</th>
+                <th data-i18n="documents.name">Імʼя</th>
                 <th data-i18n="documents.type">Тип</th>
-                <th data-i18n="documents.fileUrl">URL файла</th>
-                <th data-i18n="documents.page">Страница</th>
-                <th data-i18n="documents.size">Размер</th>
-                <th data-i18n="documents.statusMetadata">Статус / метаданные</th>
-                <th data-i18n="documents.actions">Действия</th>
+                <th data-i18n="documents.fileUrl">URL файлу</th>
+                <th data-i18n="documents.page">Сторінка</th>
+                <th data-i18n="documents.size">Розмір</th>
+                <th data-i18n="documents.statusMetadata">Статус / метадані</th>
+                <th data-i18n="documents.actions">Дії</th>
               </tr>
             </thead>
             <tbody></tbody>
@@ -180,24 +180,24 @@
       </div>
       <div id="whoisPanel" class="hidden-panel">
         <p class="subtitle small-sub" data-i18n="whois.subtitle">
-          WHOIS-информация о домене, который вы сканируете. Данные загружаются при первом открытии этой вкладки.
+          WHOIS-інформація про домен, який ви скануєте. Дані завантажуються під час першого відкриття цієї вкладки.
         </p>
         <div id="whoisContent">
-          <div id="whoisLoading" class="whois-status hidden" data-i18n="whois.loading">Загружаем WHOIS...</div>
+          <div id="whoisLoading" class="whois-status hidden" data-i18n="whois.loading">Завантажуємо WHOIS...</div>
           <div id="whoisError" class="whois-status whois-error hidden"></div>
           <div id="whoisSummaryWrapper" class="table-wrapper hidden">
             <table id="whoisSummaryTable" class="links-table whois-table">
               <thead>
                 <tr>
                   <th data-i18n="whois.field">Поле</th>
-                  <th data-i18n="whois.value">Значение</th>
+                  <th data-i18n="whois.value">Значення</th>
                 </tr>
               </thead>
               <tbody></tbody>
             </table>
           </div>
           <div id="whoisRawWrapper" class="whois-raw hidden">
-            <h3 data-i18n="whois.rawTitle">Полные данные WHOIS</h3>
+            <h3 data-i18n="whois.rawTitle">Повні дані WHOIS</h3>
             <pre id="whoisRaw"></pre>
           </div>
         </div>

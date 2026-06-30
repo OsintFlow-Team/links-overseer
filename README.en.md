@@ -1,4 +1,4 @@
-[English](README.en.md) | [Русский](README.md)
+[English](README.en.md) | [Українська](README.md) 
 
 # Links Overseer
 
@@ -99,9 +99,6 @@ The utility also:
 ---
 
 #### 📄 Report
-<p align="center">
-<img src="docs/meta-section.png" alt="Interface screenshot" width="800" style="max-width:100%;">
-</p>
 
 The **Report** is built only from already downloaded documents and shows:
 - a general summary;
@@ -229,18 +226,16 @@ Links Overseer works entirely locally. The application does not send or receive 
 ---
 
 ## 💼 About the author
-If you are interested in OSINT, I recommend visiting my resources:
 
-[![Site](https://img.shields.io/badge/Site-hacker--basement.com-1E90FF?style=flat-square&logo=firefox-browser)](https://hacker-basement.com/) [![YouTube](https://img.shields.io/badge/YouTube-@pulse__os-FF0000?style=flat-square&logo=youtube)](https://www.youtube.com/@pulse_os) [![Telegram](https://img.shields.io/badge/Telegram-@Pulsechanel-26A5E4?style=flat-square&logo=telegram)](https://t.me/Pulsechanel)
+The project was created by a team **OsintFlow**: 
 
+[![Сайт](https://img.shields.io/badge/Site-osintflow.com-FFDF00?style=flat-square&logo=firefox-browser)](https://osintflow.com/) 
+[![Telegram](https://img.shields.io/badge/Telegram-@osintflow-26A5E4?style=flat-square&logo=telegram)](https://t.me/osintflow)
+
+Development: **Pulse** 
+
+[![GitHub](https://img.shields.io/badge/GitHub-@okpulse-181717?style=flat-square&logo=github)](https://github.com/okpulse/) 
 
 ---
 
-## ❤️ Support the project
-
-If the project has been useful and you would like it to continue developing, you can support development financially:
-
-- [💎 Patreon](https://www.patreon.com/pulsepagemy)
-- [⭐ Become a sponsor on YouTube](https://www.youtube.com/channel/UCojEUrPvEvkUXEU3QWwhCwg/join)
-- [💰 Monobank Jar](https://send.monobank.ua/jar/U32Yc8ML3) 
-- 💲 **USDT (TRC20):** `TJ8pim1cBjGnypABnn27iq3FY9EVo16D7k`  
+License: *Apache-2.0 license* 

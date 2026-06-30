@@ -3,104 +3,104 @@
   const $$ = s => Array.from(document.querySelectorAll(s));
 
   const I18N = {
-    ru: {
-      "ui.language": "Язык",
-      "app.subtitle": "Проверка ссылок, сбор картинок и документов: введите стартовый адрес и глубину обхода.",
-      "form.startUrl": "Стартовый URL",
-      "form.depth": "Глубина обхода",
-      "form.depthHint": "2 — по умолчанию; 0 — только указанная страница; максимум — 5.",
-      "form.respectRobots": "Учитывать",
-      "form.robotsTitle": "Будут учитываться правила Disallow и crawl-delay.",
-      "form.downloadImages": "Скачивать картинки для анализа метаданных и разрешения",
-      "form.downloadImagesHint": "Если включено — картинки сохраняются в папку сайта и сразу анализируются.",
-      "form.downloadDocuments": "Скачивать документы для анализа метаданных",
-      "form.downloadDocumentsHint": "Если включено — документы сохраняются в папку сайта и сразу анализируются.",
+    uk: {
+      "ui.language": "Мова",
+      "app.subtitle": "Перевірка посилань, збір зображень і документів: введіть стартову адресу та глибину обходу.",
+      "form.startUrl": "Стартовий URL",
+      "form.depth": "Глибина обходу",
+      "form.depthHint": "2 — за замовчуванням; 0 — лише вказана сторінка; максимум — 5.",
+      "form.respectRobots": "Враховувати",
+      "form.robotsTitle": "Будуть враховуватися правила Disallow і crawl-delay.",
+      "form.downloadImages": "Завантажувати зображення для аналізу метаданих і роздільної здатності",
+      "form.downloadImagesHint": "Якщо увімкнено — зображення зберігаються в папку сайту й одразу аналізуються.",
+      "form.downloadDocuments": "Завантажувати документи для аналізу метаданих",
+      "form.downloadDocumentsHint": "Якщо увімкнено — документи зберігаються в папку сайту й одразу аналізуються.",
       "buttons.start": "Старт",
       "buttons.stop": "Стоп",
-      "buttons.download": "Скачать",
-      "buttons.downloading": "Загрузка...",
-      "buttons.tooLargeImage": "Слишком большой (>10 МБ)",
-      "buttons.tooLargeDocument": "Слишком большой (>300 МБ)",
-      "tabs.links": "Ссылки",
-      "tabs.images": "Картинки",
-      "tabs.documents": "Документы",
-      "filters.all": "Все",
-      "filters.internal": "Внутренние",
-      "filters.external": "Внешние",
-      "filters.errors": "Ошибки",
-      "progress.visited": "Посещено",
-      "progress.queued": "В очереди",
-      "progress.discovered": "Найдено",
-      "progress.errors": "Ошибки",
-      "links.sitePage": "Страница сайта",
+      "buttons.download": "Завантажити",
+      "buttons.downloading": "Завантаження...",
+      "buttons.tooLargeImage": "Занадто великий (>10 МБ)",
+      "buttons.tooLargeDocument": "Занадто великий (>300 МБ)",
+      "tabs.links": "Посилання",
+      "tabs.images": "Зображення",
+      "tabs.documents": "Документи",
+      "filters.all": "Усі",
+      "filters.internal": "Внутрішні",
+      "filters.external": "Зовнішні",
+      "filters.errors": "Помилки",
+      "progress.visited": "Відвідано",
+      "progress.queued": "У черзі",
+      "progress.discovered": "Знайдено",
+      "progress.errors": "Помилки",
+      "links.sitePage": "Сторінка сайту",
       "links.status": "Статус",
-      "links.timeMs": "Время, мс",
+      "links.timeMs": "Час, мс",
       "links.internalShort": "Внутр.?",
-      "links.summary": "Итого ссылок: {total} | Внутренних: {internal} | Внешних: {external} | Нерабочих/ошибок: {broken}",
-      "common.yes": "да",
-      "common.no": "нет",
-      "images.subtitle": "Галерея всех найденных картинок на сайте. Клик по превью — увеличить. Для анализа метаданных нажмите «Скачать».",
-      "images.image": "Картинка",
-      "images.imageUrl": "URL картинки",
-      "images.page": "Страница",
-      "images.resolution": "Разрешение",
-      "images.metadata": "Метаданные",
-      "images.actions": "Действия",
-      "images.noMetadata": "метаданные не обнаружены",
-      "images.downloadPrompt": "Нажмите «Скачать» чтобы проверить",
-      "images.downloadError": "Ошибка скачивания картинки",
-      "documents.subtitle": "Все найденные документы на сайте. Можно скачивать по одному или включить массовое скачивание перед стартом.",
-      "documents.downloadAll": "Скачать все",
-      "documents.downloadingAll": "Скачивание...",
-      "documents.noDocumentsToDownload": "Нет документов для скачивания",
-      "documents.report": "Отчёт",
-      "documents.backToTable": "К таблице",
-      "documents.exportPdf": "Экспорт PDF",
-      "documents.exportJson": "Экспорт JSON",
-      "documents.name": "Имя",
+      "links.summary": "Усього посилань: {total} | Внутрішніх: {internal} | Зовнішніх: {external} | Неробочих/помилок: {broken}",
+      "common.yes": "так",
+      "common.no": "ні",
+      "images.subtitle": "Галерея всіх знайдених зображень на сайті. Клік по превʼю — збільшити. Для аналізу метаданих натисніть «Завантажити».",
+      "images.image": "Зображення",
+      "images.imageUrl": "URL зображення",
+      "images.page": "Сторінка",
+      "images.resolution": "Роздільна здатність",
+      "images.metadata": "Метадані",
+      "images.actions": "Дії",
+      "images.noMetadata": "метадані не виявлено",
+      "images.downloadPrompt": "Натисніть «Завантажити», щоб перевірити",
+      "images.downloadError": "Помилка завантаження зображення",
+      "documents.subtitle": "Усі знайдені документи на сайті. Можна завантажувати по одному або увімкнути масове завантаження перед стартом.",
+      "documents.downloadAll": "Завантажити все",
+      "documents.downloadingAll": "Завантаження...",
+      "documents.noDocumentsToDownload": "Немає документів для завантаження",
+      "documents.report": "Звіт",
+      "documents.backToTable": "До таблиці",
+      "documents.exportPdf": "Експорт PDF",
+      "documents.exportJson": "Експорт JSON",
+      "documents.name": "Імʼя",
       "documents.type": "Тип",
-      "documents.fileUrl": "URL файла",
-      "documents.page": "Страница",
-      "documents.size": "Размер",
-      "documents.statusMetadata": "Статус / метаданные",
-      "documents.actions": "Действия",
-      "documents.summary": "Найдено документов: {total} | Скачано: {downloaded} | С метаданными: {withMeta}",
-      "documents.downloadPrompt": "Нажмите «Скачать» чтобы проверить",
-      "documents.downloadError": "Ошибка скачивания документа: {error}",
-      "documents.exportNoDownloaded": "Нет скачанных документов для экспорта.",
-      "documents.noActiveJob": "Не найдена активная задача.",
-      "documents.reportTitle": "Отчёт изучения метаданных",
-      "documents.reportEmpty": "Отчёт строится только по уже скачанным документам. Пока данных нет.",
-      "documents.reportDownloaded": "Скачано документов",
-      "documents.reportWithMetadata": "С метаданными",
-      "documents.reportSections": "Разделов метаданных",
-      "documents.reportValues": "Всего найденных значений",
+      "documents.fileUrl": "URL файлу",
+      "documents.page": "Сторінка",
+      "documents.size": "Розмір",
+      "documents.statusMetadata": "Статус / метадані",
+      "documents.actions": "Дії",
+      "documents.summary": "Знайдено документів: {total} | Завантажено: {downloaded} | З метаданими: {withMeta}",
+      "documents.downloadPrompt": "Натисніть «Завантажити», щоб перевірити",
+      "documents.downloadError": "Помилка завантаження документа: {error}",
+      "documents.exportNoDownloaded": "Немає завантажених документів для експорту.",
+      "documents.noActiveJob": "Активне завдання не знайдено.",
+      "documents.reportTitle": "Звіт дослідження метаданих",
+      "documents.reportEmpty": "Звіт формується лише за вже завантаженими документами. Поки що даних немає.",
+      "documents.reportDownloaded": "Завантажено документів",
+      "documents.reportWithMetadata": "З метаданими",
+      "documents.reportSections": "Розділів метаданих",
+      "documents.reportValues": "Усього знайдених значень",
       "documents.defaultFile": "Документ",
-      "documents.foundOn": " — найдено на: ",
-      "metadata.other": "Другое",
-      "whois.subtitle": "WHOIS-информация о домене, который вы сканируете. Данные загружаются при первом открытии этой вкладки.",
-      "whois.loading": "Загружаем WHOIS...",
+      "documents.foundOn": " — знайдено на: ",
+      "metadata.other": "Інше",
+      "whois.subtitle": "WHOIS-інформація про домен, який ви скануєте. Дані завантажуються під час першого відкриття цієї вкладки.",
+      "whois.loading": "Завантажуємо WHOIS...",
       "whois.field": "Поле",
-      "whois.value": "Значение",
-      "whois.rawTitle": "Полные данные WHOIS",
-      "whois.enterTarget": "Введите URL или домен в поле выше, чтобы получить WHOIS.",
-      "whois.requestFailed": "Не удалось получить WHOIS: {error}",
-      "whois.requestError": "ошибка запроса",
+      "whois.value": "Значення",
+      "whois.rawTitle": "Повні дані WHOIS",
+      "whois.enterTarget": "Введіть URL або домен у полі вище, щоб отримати WHOIS.",
+      "whois.requestFailed": "Не вдалося отримати WHOIS: {error}",
+      "whois.requestError": "помилка запиту",
       "whois.domain": "Домен",
-      "whois.registrar": "Регистратор",
-      "whois.registrant": "Владелец",
-      "whois.created": "Создан",
-      "whois.updated": "Обновлён",
-      "whois.expires": "Истекает",
-      "alerts.invalidUrl": "Введите корректный URL, начиная с http(s)://",
-      "alerts.startError": "Ошибка запуска: {error}",
-      "status.found": "найден",
-      "status.stopped": "остановлен",
-      "status.downloadError": "ошибка скачивания",
-      "status.tooLarge": "слишком большой",
-      "status.downloaded": "скачан",
-      "status.metadataExtracted": "метаданные извлечены",
-      "status.noMetadata": "метаданные не обнаружены"
+      "whois.registrar": "Реєстратор",
+      "whois.registrant": "Власник",
+      "whois.created": "Створено",
+      "whois.updated": "Оновлено",
+      "whois.expires": "Закінчується",
+      "alerts.invalidUrl": "Введіть коректний URL, починаючи з http(s)://",
+      "alerts.startError": "Помилка запуску: {error}",
+      "status.found": "знайдено",
+      "status.stopped": "зупинено",
+      "status.downloadError": "помилка завантаження",
+      "status.tooLarge": "занадто великий",
+      "status.downloaded": "завантажено",
+      "status.metadataExtracted": "метадані вилучено",
+      "status.noMetadata": "метадані не виявлено"
     },
     en: {
       "ui.language": "Language",
@@ -203,8 +203,8 @@
     }
   };
 
-  let LANG = localStorage.getItem("linksOverseerLang") || "ru";
-  if (!I18N[LANG]) LANG = "ru";
+  let LANG = localStorage.getItem("linksOverseerLang") || "uk";
+  if (!I18N[LANG]) LANG = "uk";
 
   let JOB_ID = null;
   let ALL_RESULTS = [];
@@ -226,8 +226,8 @@
   let WHOIS_TARGET = null;
 
   function t(key, vars){
-    var dict = I18N[LANG] || I18N.ru;
-    var value = dict[key] || I18N.ru[key] || key;
+    var dict = I18N[LANG] || I18N.uk;
+    var value = dict[key] || I18N.uk[key] || key;
     if (vars) {
       Object.keys(vars).forEach(function(k){
         value = value.replace(new RegExp('\\{' + k + '\\}', 'g'), vars[k]);
@@ -279,21 +279,21 @@
     if (!raw) return '';
     var exact = {
       'метаданные не обнаружены': t('status.noMetadata'),
-      'EXIF найдено': LANG === 'en' ? 'EXIF found' : 'EXIF найдено',
-      'текстовый файл: служебные метаданные обычно отсутствуют': LANG === 'en' ? 'text file: service metadata is usually absent' : 'текстовый файл: служебные метаданные обычно отсутствуют',
+      'EXIF найдено': LANG === 'en' ? 'EXIF found' : 'EXIF знайдено',
+      'текстовый файл: служебные метаданные обычно отсутствуют': LANG === 'en' ? 'text file: service metadata is usually absent' : 'текстовий файл: службові метадані зазвичай відсутні',
       'метаданные не обнаружены': t('status.noMetadata'),
-      'PDF скачан; явные метаданные не обнаружены': LANG === 'en' ? 'PDF downloaded; explicit metadata not found' : 'PDF скачан; явные метаданные не обнаружены',
-      'OOXML скачан; явные метаданные не обнаружены': LANG === 'en' ? 'OOXML downloaded; explicit metadata not found' : 'OOXML скачан; явные метаданные не обнаружены',
-      'старый Office-формат скачан; явные метаданные не обнаружены': LANG === 'en' ? 'legacy Office format downloaded; explicit metadata not found' : 'старый Office-формат скачан; явные метаданные не обнаружены',
-      'не удалось разобрать OOXML': LANG === 'en' ? 'failed to parse OOXML' : 'не удалось разобрать OOXML',
-      'старый Office-формат: не удалось разобрать контейнер OLE': LANG === 'en' ? 'legacy Office format: failed to parse OLE container' : 'старый Office-формат: не удалось разобрать контейнер OLE'
+      'PDF скачан; явные метаданные не обнаружены': LANG === 'en' ? 'PDF downloaded; explicit metadata not found' : 'PDF завантажено; явні метадані не виявлено',
+      'OOXML скачан; явные метаданные не обнаружены': LANG === 'en' ? 'OOXML downloaded; explicit metadata not found' : 'OOXML завантажено; явні метадані не виявлено',
+      'старый Office-формат скачан; явные метаданные не обнаружены': LANG === 'en' ? 'legacy Office format downloaded; explicit metadata not found' : 'старий Office-формат завантажено; явні метадані не виявлено',
+      'не удалось разобрать OOXML': LANG === 'en' ? 'failed to parse OOXML' : 'не вдалося розібрати OOXML',
+      'старый Office-формат: не удалось разобрать контейнер OLE': LANG === 'en' ? 'legacy Office format: failed to parse OLE container' : 'старий Office-формат: не вдалося розібрати контейнер OLE'
     };
     if (exact[raw]) return exact[raw];
     return raw;
   }
 
   function metadataKeyLabel(key){
-    if (String(key || '').trim() === 'Другое') return t('metadata.other');
+    if (['Другое', 'Інше'].indexOf(String(key || '').trim()) !== -1) return t('metadata.other');
     return key || '';
   }
 
@@ -885,7 +885,7 @@
   function sanitizeExportFilePart(value){
     return String(value || 'report')
       .replace(/^https?:\/\//i, '')
-      .replace(/[^a-zA-Z0-9а-яА-ЯёЁ._-]+/g, '_')
+      .replace(/[^a-zA-Z0-9а-яА-ЯёЁіІїЇєЄґҐ._-]+/g, '_')
       .replace(/^_+|_+$/g, '')
       .slice(0, 60) || 'report';
   }
@@ -936,7 +936,7 @@
         groups[key].values[valKey].docs.push(doc);
       });
     });
-    var locale = LANG === 'en' ? 'en' : 'ru';
+    var locale = LANG === 'en' ? 'en' : 'uk';
     var sections = Object.keys(groups).sort(function(a,b){ return metadataKeyLabel(a).localeCompare(metadataKeyLabel(b), locale); }).map(function(key){
       var values = Object.values(groups[key].values).sort(function(a,b){
         if (b.count !== a.count) return b.count - a.count;

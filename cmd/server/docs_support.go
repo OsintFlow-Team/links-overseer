@@ -2109,24 +2109,26 @@ func normalizeReportLang(lang string) string {
 	switch lang {
 	case "en":
 		return "en"
+	case "uk":
+		return "uk"
 	default:
-		return "ru"
+		return "uk"
 	}
 }
 
 func reportText(lang, key string) string {
 	lang = normalizeReportLang(lang)
 	values := map[string]map[string]string{
-		"ru": {
-			"title":        "Отчёт изучения метаданных",
+		"uk": {
+			"title":        "Звіт дослідження метаданих",
 			"site":         "Сайт",
-			"createdAt":    "Дата создания",
-			"downloaded":   "Скачано документов",
-			"withMetadata": "С метаданными",
-			"sections":     "Разделов метаданных",
-			"values":       "Всего найденных значений",
-			"noDownloaded": "Нет скачанных документов для экспорта.",
-			"other":        "Другое",
+			"createdAt":    "Дата створення",
+			"downloaded":   "Завантажено документів",
+			"withMetadata": "З метаданими",
+			"sections":     "Розділів метаданих",
+			"values":       "Усього знайдених значень",
+			"noDownloaded": "Немає завантажених документів для експорту.",
+			"other":        "Інше",
 		},
 		"en": {
 			"title":        "Metadata Analysis Report",
@@ -2143,13 +2145,13 @@ func reportText(lang, key string) string {
 	if v, ok := values[lang][key]; ok {
 		return v
 	}
-	return values["ru"][key]
+	return values["uk"][key]
 }
 
 func localizedReportSections(sections []documentsReportSection, lang string) []documentsReportSection {
 	out := make([]documentsReportSection, 0, len(sections))
 	for _, section := range sections {
-		if strings.EqualFold(strings.TrimSpace(section.Key), "Другое") {
+		if strings.EqualFold(strings.TrimSpace(section.Key), "Другое") || strings.EqualFold(strings.TrimSpace(section.Key), "Інше") {
 			section.Key = reportText(lang, "other")
 		}
 		out = append(out, section)
@@ -2318,7 +2320,7 @@ func sanitizeExportFilePart(value string) string {
 		return "report"
 	}
 	v = regexp.MustCompile(`^https?://`).ReplaceAllString(v, "")
-	v = regexp.MustCompile(`[^a-zA-Z0-9а-яА-ЯёЁ._-]+`).ReplaceAllString(v, "_")
+	v = regexp.MustCompile(`[^a-zA-Z0-9а-яА-ЯёЁіІїЇєЄґҐ._-]+`).ReplaceAllString(v, "_")
 	v = strings.Trim(v, "_")
 	if len([]rune(v)) > 60 {
 		v = string([]rune(v)[:60])
@@ -2429,12 +2431,12 @@ func findPDFReportFontPath() (string, error) {
 			return path, nil
 		}
 	}
-	return "", fmt.Errorf("не найден TTF-шрифт для PDF: встроенный шрифт недоступен и системные шрифты не найдены")
+	return "", fmt.Errorf("не знайдено TTF-шрифт для PDF: вбудований шрифт недоступний і системні шрифти не знайдені")
 }
 
 func ensureBundledPDFReportFontPath() (string, error) {
 	if len(bundledPDFReportFont) == 0 {
-		return "", fmt.Errorf("встроенный TTF-шрифт пуст")
+		return "", fmt.Errorf("вбудований TTF-шрифт порожній")
 	}
 	fontPath := filepath.Join(os.TempDir(), "links-overseer-DejaVuSans.ttf")
 	if st, err := os.Stat(fontPath); err == nil && !st.IsDir() && st.Size() == int64(len(bundledPDFReportFont)) {
